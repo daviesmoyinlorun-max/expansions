@@ -1,0 +1,263 @@
+#one{
+    top: 0;
+    left: 0;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: whitesmoke;
+    background-image: url(image/IMG-20250616-WA0096.jpg);
+    background-size: cover;
+}
+#one2{
+    height: 8%;
+    position: absolute;
+    margin-top: 3.5%;
+    margin-left: 80%;
+}
+#one3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+    color: rgb(240, 7, 7);
+    position: absolute;
+    margin-top: 10%;
+    margin-left: 20%;
+    text-decoration: none;
+}
+#one4{
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: rgb(65, 58, 58);
+    position: absolute;
+    margin-top: 13%;
+    margin-left: 20%;
+    text-decoration: none;  
+}
+#two{
+    height: 17%;
+    width: 100%;
+    bottom: 0;
+    position: absolute;
+    background-color: rgb(15, 15, 15, 0.8);
+}
+#three{
+             height: 70%;
+    width: 20%;
+    margin-top: 2%;
+    margin-left: 10%;
+    position: absolute;
+    background-color:rgba(12, 12, 12, 0.3);
+    border-radius: 15px 15px 15px 15px;
+    border: 2px white solid;
+}
+#three2{
+    height: 80%;
+    position: absolute;
+    margin-top: 3%;
+    margin-left: 3%;
+    border-radius: 100px 100px 100px 100px;
+}
+#three3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: white;
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 40%;
+    text-decoration: none;
+}
+#three4{
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    color: white;
+    position: absolute;
+    margin-top: 6%;
+    margin-left: 40%;
+    text-decoration: none;   
+}
+#four{
+           height: 70%;
+    width: 20%;
+    margin-top: 2%;
+    margin-left: 40%;
+    position: absolute;
+    background-color:rgba(12, 12, 12, 0.3);
+    border-radius: 15px 15px 15px 15px;
+    border: 2px white solid;
+}
+#four2{
+    height: 80%;
+    position: absolute;
+    margin-top: 3%;
+    margin-left: 3%;
+    border-radius: 100px 100px 100px 100px;
+}
+#four3{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: white;
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 40%;
+    text-decoration: none;
+}
+#four4{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    color: white;
+    position: absolute;
+    margin-top: 6%;
+    margin-left: 40%;
+    text-decoration: none;   
+}
+#five{
+          height: 70%;
+    width: 20%;
+    margin-top: 2%;
+    margin-left: 70%;
+    position: absolute;
+    background-color:rgba(12, 12, 12, 0.3);
+    border-radius: 15px 15px 15px 15px;
+    border: 2px white solid;
+}
+#five2{
+    height: 80%;
+    position: absolute;
+    margin-top: 3%;
+    margin-left: 3%;
+    border-radius: 100px 100px 100px 100px;
+}
+#five3{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: white;
+    position: absolute;
+    margin-top: 2%;
+    margin-left: 40%;
+    text-decoration: none;
+}
+#five4{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    color: white;
+    position: absolute;
+    margin-top: 6%;
+    margin-left: 40%;
+    text-decoration: none;   
+}
+#percent{
+    height: 45%;
+    width: 17%;
+    margin-top: 9%;
+    margin-left: 75%;
+    background-color: rgb(182, 77, 77);
+    position: absolute;
+    border-radius: 15px 15px 15px 15px;
+}
+#percent2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    margin-top: 5%;
+    margin-left: 17%;
+    position: absolute;
+    text-decoration: none;
+    color: white;
+}
+#country{
+    margin-left: 4%;
+    margin-top: 20%;
+    position: absolute;
+    color: white;
+    background-color:rgb(182, 77, 77) ;
+    border: none;
+}
+#language{
+     margin-left: 65%;
+    margin-top: 20%;
+    position: absolute;
+    color: white;
+    background-color:rgb(182, 77, 77) ;
+    border: none;
+}
+#percent3{
+    margin-top: 30%;
+    margin-left: 8%;
+    position: absolute;
+}
+#percent4{
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    margin-top: 30%;
+    margin-left: 14%;
+    position: absolute;
+    text-decoration: none;
+    color: white; 
+}
+#percent5{
+    width: 75%;
+    padding: 8px;
+    border-radius: 7px 7px 7px 7px;
+    border-color: whitesmoke;
+    position: absolute;
+    margin-top: 40%;
+    margin-left: 8%;
+    background-color:rgb(182, 77, 77) ;
+}
+#percent6{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    margin-top: 55%;
+    margin-left: 10%;
+    position: absolute;
+    text-decoration: none;
+    color: white; 
+}
+#percent7{
+  margin-top: 70%;
+    margin-left: 8%;
+    position: absolute;   
+}
+#percent8{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    margin-top: 70%;
+    margin-left: 15%;
+    position: absolute;
+    text-decoration: none;
+    color: white;    
+}
+#percent9{
+        width: 82%;
+    padding: 8px;
+    border-radius: 7px 7px 7px 7px;
+    border-color: whitesmoke;
+    position: absolute;
+    margin-top: 80%;
+    margin-left: 8%;
+    background-color:rgb(109, 20, 20) ;
+}
+#percent10{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    margin-top: 98%;
+    margin-left: 25%;
+    position: absolute;
+    text-decoration: none;
+    color: white;       
+}
+#decade{
+    height: 10%;
+    width: 82%;
+    position: absolute;
+    margin-top: 110%;
+    margin-left: 9%;
+    background-color: rgb(85, 34, 34);
+}
+#decade2{
+         font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    margin-top: 3%;
+    margin-left: 17%;
+    position: absolute;
+    text-decoration: none;
+    color: wheat;       
+}
